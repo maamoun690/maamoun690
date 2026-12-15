@@ -1,16 +1,76 @@
-## Hi there 👋
+Hi, I'm Maamoun Mares 👋
 
-<!--
-**maamoun690/maamoun690** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science student at the Higher Institute of Computer Science of Mahdia (ISIMA), Tunisia, interested in software engineering, application development, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical projects, exploring new technologies, and continuously improving my programming skills.
+
+---
+
+💻 Technical Skills
+
+Programming Languages
+
+- Python
+- C
+- C++
+
+Web Development
+
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- Laravel
+- Node.js
+
+Databases
+
+- SQL
+- MySQL
+
+Tools & Technologies
+
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+🎯 Areas of Interest
+
+- Software Engineering
+- Full-Stack Development
+- Backend Development
+- Algorithms & Data Structures
+- Artificial Intelligence
+- Cybersecurity
+- Computer Networks
+
+---
+
+📚 Currently Learning
+
+- Software Engineering Fundamentals
+- Advanced Programming Concepts
+- Building Scalable Web Applications
+- Problem Solving
+
+---
+
+🚀 Featured Projects
+
+Coming soon — more projects under development.
+
+---
+
+🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/maamoun-mares-3a31a3323?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Portfolio: YOUR_PORTFOLIO_URL
+- Email: maamoun9mares9@gmail.com 
+
+---
+
+Always learning. Always building. Always improving.

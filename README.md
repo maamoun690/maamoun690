@@ -49,8 +49,7 @@ Coming soon — more projects under development.
 
 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/maamoun-mares-3a31a3323?utm_source=share_via&utm_content=profile&utm_medium=member_android
-- Portfolio: YOUR_PORTFOLIO_URL
+- LinkedIn: https://www.linkedin.com/in/maamoun-mares-3a31a3323/
 - Email: maamoun9mares9@gmail.com 
 
 ---

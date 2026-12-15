@@ -8,19 +8,9 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 ---
 
-💻 Technical Skills
-
 ## 🛠️ Tech Stack
 
 ![My Skills](https://skillicons.dev/icons?i=python,c,cpp,html,css,js,php,laravel,nodejs,mysql,git,github,vscode)
-
-Programming Languages: Python · C · C++
-
-Web Development: HTML5 · CSS3 · JavaScript · PHP · Laravel · Node.js
-
-Databases: SQL · MySQL
-
-Tools: Git · GitHub · VS Code
 
 ---
 
@@ -50,13 +40,7 @@ Tools: Git · GitHub · VS Code
 Coming soon — more projects under development.
 
 ---
-
-🤝 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/maamoun-mares-3a31a3323/
-- Email: maamoun9mares9@gmail.com 
-
-
+ 
 ## 🤝 Connect With Me
 
 <p align="center">

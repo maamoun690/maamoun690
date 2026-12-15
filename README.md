@@ -56,6 +56,21 @@ Coming soon — more projects under development.
 - LinkedIn: https://www.linkedin.com/in/maamoun-mares-3a31a3323/
 - Email: maamoun9mares9@gmail.com 
 
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/maamoun-mares-3a31a3323/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:maamoun9mares9@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/maamoun690">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
 ---
 
 Always learning. Always building. Always improving.

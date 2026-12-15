@@ -1,4 +1,4 @@
-Hi, I'm Maamoun Mares 👋
+## Hi, I'm Maamoun Mares 👋
 
 Computer Science Student | Aspiring Software Engineer
 
@@ -58,3 +58,15 @@ Coming soon — more projects under development.
 ---
 
 Always learning. Always building. Always improving.
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=maamoun690&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maamoun690&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=maamoun690&theme=tokyonight&hide_border=true" />
+</p>

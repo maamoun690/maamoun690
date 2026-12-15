@@ -10,6 +10,10 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 💻 Technical Skills
 
+## 🛠️ Tech Stack
+
+![My Skills](https://skillicons.dev/icons?i=python,c,cpp,html,css,js,php,laravel,nodejs,mysql,git,github,vscode)
+
 Programming Languages: Python · C · C++
 
 Web Development: HTML5 · CSS3 · JavaScript · PHP · Laravel · Node.js

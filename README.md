@@ -10,31 +10,13 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 💻 Technical Skills
 
-Programming Languages
+Programming Languages: Python · C · C++
 
-- Python
-- C
-- C++
+Web Development: HTML5 · CSS3 · JavaScript · PHP · Laravel · Node.js
 
-Web Development
+Databases: SQL · MySQL
 
-- HTML5
-- CSS3
-- JavaScript
-- PHP
-- Laravel
-- Node.js
-
-Databases
-
-- SQL
-- MySQL
-
-Tools & Technologies
-
-- Git
-- GitHub
-- Visual Studio Code
+Tools: Git · GitHub · VS Code
 
 ---
 

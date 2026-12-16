@@ -77,13 +77,6 @@ Always learning. Always building. Always improving.
 
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=maamoun690&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maamoun690&show_icons=true&theme=dark" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maamoun690&layout=compact&theme=dark" height="165"/>
-</p>
 
 ### 👀 Profile Views
 

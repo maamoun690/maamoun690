@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="file_000000007aa882108756f80bee3cb714.png" width="100%" alt="Maamoun Mares - Developer Banner"/>
+</p>
+
 ## Hi, I'm Maamoun Mares 👋
 
 Computer Science Student | Aspiring Software Engineer

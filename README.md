@@ -89,4 +89,4 @@ Always learning. Always building. Always improving.
 
 <img src="https://komarev.com/ghpvc/?username=maamoun690&color=orange&style=for-the-badge"/>
 
-<img src="https://komarev.com/ghpvc/?username=maamoun690&color=orange&style=for-the-badge"/>
+![Snake animation](https://raw.githubusercontent.com/maamoun690/maamoun690/output/github-contribution-grid-snake.svg)

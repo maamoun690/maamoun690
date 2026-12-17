@@ -61,9 +61,6 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 ---
 
-Always learning. Always building. Always improving.
-
-
 ##  Statistics
 
 <p align="center">
@@ -76,7 +73,6 @@ Always learning. Always building. Always improving.
 
 </p>
 
-
 ### Profile Views
 
 <img src="https://komarev.com/ghpvc/?username=maamoun690&color=orange&style=for-the-badge"/>
@@ -86,3 +82,5 @@ Always learning. Always building. Always improving.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maamoun690/maamoun690/output/snake-dark.svg">
   <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/maamoun690/maamoun690/output/snake.svg">
 </picture>
+
+Always learning. Always building. Always improving.

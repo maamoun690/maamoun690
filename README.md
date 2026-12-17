@@ -28,10 +28,10 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 ## Currently Learning
 
-- Software Engineering Fundamentals
-- Advanced Programming Concepts
-- Building Scalable Web Applications
-- Problem Solving
+- CI/CD with GitHub Actions
+- Containers and Kubernetes
+- Web development with Laravel
+- Data structures and algorithms
 
 ---
 
@@ -73,14 +73,20 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 </p>
 
+---
+
 ### Profile Views
 
 <img src="https://komarev.com/ghpvc/?username=maamoun690&color=orange&style=for-the-badge"/>
+
+---
 
 ### Contributions
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maamoun690/maamoun690/output/snake-dark.svg">
   <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/maamoun690/maamoun690/output/snake.svg">
 </picture>
+
+---
 
 Always learning. Always building. Always improving.

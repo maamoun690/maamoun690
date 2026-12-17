@@ -81,6 +81,7 @@ Always learning. Always building. Always improving.
 
 <img src="https://komarev.com/ghpvc/?username=maamoun690&color=orange&style=for-the-badge"/>
 
+### Contributions
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maamoun690/maamoun690/output/snake-dark.svg">
   <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/maamoun690/maamoun690/output/snake.svg">

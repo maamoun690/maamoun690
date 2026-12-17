@@ -15,7 +15,7 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 ##  Tech Stack
 
-![My Skills](https://skillicons.dev/icons?i=python,c,cpp,html,css,js,php,laravel,nodejs,mysql,git,github,vscode)
+![My Skills](https://skillicons.dev/icons?i=python,c,cpp,html,css,js,php,laravel,nodejs,mysql,docker,kubernetes,githubactions,prometheus,grafana,git,github,vscode)
 
 ---
 
@@ -42,7 +42,11 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 ## Featured Projects
 
-Coming soon — more projects under development.
+| Project | Description | Stack |
+|---|---|---|
+| [devops-pro](https://github.com/maamoun690/devops-pro) | API with CI/CD, monitoring and Kubernetes deployment | Flask, Docker, GitHub Actions, Prometheus |
+| [location-voiture](https://github.com/maamoun690/location-voiture) | Car rental web application | Laravel, PHP, MySQL |
+| [tunisia-discover](https://github.com/maamoun690/tunisia-discover) | Website about destinations and food in Tunisia | HTML, CSS, JavaScript |
 
 ---
  

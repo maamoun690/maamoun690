@@ -3,7 +3,7 @@
   <img src="file_000000007aa882108756f80bee3cb714.png" width="100%" alt="Maamoun Mares - Developer Banner"/>
 </p>
 
-## Hi, I'm Maamoun Mares 👋
+## Hi, I'm Maamoun Mares 
 
 Computer Science Student | Aspiring Software Engineer
 
@@ -13,13 +13,13 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ![My Skills](https://skillicons.dev/icons?i=python,c,cpp,html,css,js,php,laravel,nodejs,mysql,git,github,vscode)
 
 ---
 
-🎯 Areas of Interest
+## Areas of Interest
 
 - Software Engineering
 - Full-Stack Development
@@ -31,7 +31,7 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 ---
 
-📚 Currently Learning
+## Currently Learning
 
 - Software Engineering Fundamentals
 - Advanced Programming Concepts
@@ -40,13 +40,13 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 ---
 
-🚀 Featured Projects
+## Featured Projects
 
 Coming soon — more projects under development.
 
 ---
  
-## 🤝 Connect With Me
+##  Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maamoun-mares-3a31a3323/">
@@ -65,7 +65,7 @@ Coming soon — more projects under development.
 Always learning. Always building. Always improving.
 
 
-## 📊 GitHub Statistics
+##  Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=maamoun690&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
@@ -78,7 +78,7 @@ Always learning. Always building. Always improving.
 </p>
 
 
-### 👀 Profile Views
+### Profile Views
 
 <img src="https://komarev.com/ghpvc/?username=maamoun690&color=orange&style=for-the-badge"/>
 

@@ -48,7 +48,7 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 ##  Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/maamoun-mares-3a31a3323/">
+  <a href="www.linkedin.com/in/maamoun-mares">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:maamoun9mares9@gmail.com">

@@ -1,37 +1,10 @@
-## Hi, I'm Maamoun Mares 
+## Hi, I'm Maamoun Mares
 
 Computer Science Student | Aspiring Software Engineer
 
-I'm a Computer Science student at the Higher Institute of Computer Science of Mahdia (ISIMA), Tunisia, interested in software engineering, application development, and problem-solving.
+I'm a Computer Science student at the Higher Institute of Computer Science of Mahdia (ISIMA), Tunisia. I build web applications that solve problems I see around me: reading the Quran together as a group, finding course documents, and managing car rentals.
 
-I enjoy building practical projects, exploring new technologies, and continuously improving my programming skills.
-
----
-
-##  Tech Stack
-
-![My Skills](https://skillicons.dev/icons?i=python,c,cpp,html,css,js,php,laravel,nodejs,mysql,docker,kubernetes,githubactions,prometheus,grafana,git,github,vscode)
-
----
-
-## Areas of Interest
-
-- Software Engineering
-- Full-Stack Development
-- Backend Development
-- Algorithms & Data Structures
-- Artificial Intelligence
-- Cybersecurity
-- Computer Networks
-
----
-
-## Currently Learning
-
-- CI/CD with GitHub Actions
-- Containers and Kubernetes
-- Web development with Laravel
-- Data structures and algorithms
+**Portfolio:** [maamoun690.github.io/portfolio](https://maamoun690.github.io/portfolio/)
 
 ---
 
@@ -39,49 +12,81 @@ I enjoy building practical projects, exploring new technologies, and continuousl
 
 | Project | Description | Stack |
 |---|---|---|
-| [devops-pro](https://github.com/maamoun690/devops-pro) | API with CI/CD, monitoring and Kubernetes deployment | Flask, Docker, GitHub Actions, Prometheus |
-| [location-voiture](https://github.com/maamoun690/location-voiture) | Car rental web application | Laravel, PHP, MySQL |
-| [tunisia-discover](https://github.com/maamoun690/tunisia-discover) | Website about destinations and food in Tunisia | HTML, CSS, JavaScript |
+| [SABILI](https://github.com/maamoun690/SABILI) ([live](https://maamoun690.github.io/SABILI/)) | Complete the Quran together: khatma planner, groups of 2 to 30 people with live progress, and a multilingual reader | JavaScript, Firebase |
+| [Daftari](https://github.com/maamoun690/daftari) | Course documents for students in organized folders, with every submission reviewed before it is published | React, TypeScript, Supabase |
+| [location-voiture](https://github.com/maamoun690/location-voiture) ([live](https://location-voiture.ethiodeploy.app/)) | Car rental application with online reservations and an admin dashboard | Laravel, PHP, MySQL |
+| [devops-pro](https://github.com/maamoun690/devops-pro) | End-to-end DevOps workflow around a small API: tests, CI/CD, monitoring and Kubernetes deployment | Flask, Docker, GitHub Actions, Prometheus, Grafana |
+
+**For ISIMA students:** [ISIMA-LCS1-Cours](https://github.com/maamoun690/ISIMA-LCS1-Cours) gathers first-year courses, exercises, labs and past exams. Contributions are welcome.
 
 ---
- 
-##  Connect With Me
+
+## Tech Stack
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=python,c,cpp,js,ts,php,html,css)
+
+**Frameworks and databases**
+
+![Frameworks and databases](https://skillicons.dev/icons?i=react,vite,laravel,flask,nodejs,mysql,firebase,supabase)
+
+**DevOps and tools**
+
+![DevOps and tools](https://skillicons.dev/icons?i=docker,kubernetes,githubactions,prometheus,grafana,git,github,vscode)
+
+---
+
+## Currently Learning
+
+- React and TypeScript
+- Web development with Laravel
+- CI/CD with GitHub Actions
+- Containers and Kubernetes
+- Data structures and algorithms
+
+---
+
+## Areas of Interest
+
+- Software Engineering
+- Full-Stack and Backend Development
+- Algorithms & Data Structures
+- Artificial Intelligence
+- Cybersecurity
+- Computer Networks
+
+---
+
+## Connect With Me
 
 <p align="center">
-  <a href="[www.linkedin.com/in/maamoun-mares](https://www.linkedin.com/in/maamoun-mares/)">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/maamoun-mares/">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:maamoun9mares9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/maamoun690">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://maamoun690.github.io/portfolio/">
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-##  Statistics
+## Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maamoun690&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=maamoun690&layout=compact&langs_count=10&theme=tokyonight&hide_border=true"
-  height="165"
-/>
-
+  <img alt="GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=maamoun690&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=maamoun690&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
----
-
-### Profile Views
-
-<img src="https://komarev.com/ghpvc/?username=maamoun690&color=orange&style=for-the-badge"/>
-
----
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=maamoun690&color=orange&style=for-the-badge" />
+</p>
 
 ### Contributions
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maamoun690/maamoun690/output/snake-dark.svg">
   <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/maamoun690/maamoun690/output/snake.svg">

@@ -2,7 +2,7 @@
 
 Computer Science Student | Aspiring Software Engineer
 
-I'm a Computer Science student at the Higher Institute of Computer Science of Mahdia (ISIMA), Tunisia. I build web applications that solve problems I see around me: reading the Quran together as a group, finding course documents, and managing car rentals.
+I'm a Computer Science student at the Higher Institute of Computer Science of Mahdia (ISIMA), Tunisia. I build web and mobile apps that solve problems I see around me, from reading the Quran together to finding course documents and detecting water leaks.
 
 **Portfolio:** [maamoun690.github.io/portfolio](https://maamoun690.github.io/portfolio/)
 
@@ -15,7 +15,9 @@ I'm a Computer Science student at the Higher Institute of Computer Science of Ma
 | [SABILI](https://github.com/maamoun690/SABILI) ([live](https://maamoun690.github.io/SABILI/)) | Complete the Quran together: khatma planner, groups of 2 to 30 people with live progress, and a multilingual reader | JavaScript, Firebase |
 | [Daftari](https://github.com/maamoun690/daftari) | Course documents for students in organized folders, with every submission reviewed before it is published | React, TypeScript, Supabase |
 | [location-voiture](https://github.com/maamoun690/location-voiture) ([live](https://location-voiture.ethiodeploy.app/)) | Car rental application with online reservations and an admin dashboard | Laravel, PHP, MySQL |
-| [devops-pro](https://github.com/maamoun690/devops-pro) | End-to-end DevOps workflow around a small API: tests, CI/CD, monitoring and Kubernetes deployment | Flask, Docker, GitHub Actions, Prometheus, Grafana |
+| [Delivery app](https://github.com/maamoun690/delivery-app) ([live](https://maamoun690.github.io/delivery-app/)) | Mobile delivery app with a store map and checkout, plus an admin panel for stores, products, orders and couriers | Flutter, Laravel, MySQL |
+| [Goutte (devops-pro)](https://github.com/maamoun690/devops-pro) | Detects household water leaks from overnight meter readings, with an AI assistant, tests, CI/CD and monitoring | Flask, Docker, Kubernetes, Prometheus, Grafana |
+| [Tunisia Discover](https://github.com/maamoun690/Guide-touristique) | Website about destinations and food in Tunisia | HTML, CSS, JavaScript |
 
 **For ISIMA students:** [ISIMA-LCS1-Cours](https://github.com/maamoun690/ISIMA-LCS1-Cours) gathers first-year courses, exercises, labs and past exams. Contributions are welcome.
 
@@ -29,7 +31,7 @@ I'm a Computer Science student at the Higher Institute of Computer Science of Ma
 
 **Frameworks and databases**
 
-![Frameworks and databases](https://skillicons.dev/icons?i=react,vite,laravel,flask,nodejs,mysql,firebase,supabase)
+![Frameworks and databases](https://skillicons.dev/icons?i=react,vite,flutter,laravel,flask,nodejs,mysql,firebase,supabase)
 
 **DevOps and tools**
 

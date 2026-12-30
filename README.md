@@ -2,7 +2,7 @@
 
 Computer Science Student | Aspiring Software Engineer
 
-I'm a Computer Science student at the Higher Institute of Computer Science of Mahdia (ISIMA), Tunisia. I build web and mobile apps that solve problems I see around me, from reading the Quran together to finding course documents and detecting water leaks.
+I'm a Computer Science student at the Higher Institute of Computer Science of Mahdia (ISIMA), Tunisia, interested in software engineering and full-stack development. I build web and mobile applications, from the interface to the database and deployment.
 
 **Portfolio:** [maamoun690.github.io/portfolio](https://maamoun690.github.io/portfolio/)
 
@@ -12,7 +12,7 @@ I'm a Computer Science student at the Higher Institute of Computer Science of Ma
 
 | Project | Description | Stack |
 |---|---|---|
-| [SABILI](https://github.com/maamoun690/SABILI) ([live](https://maamoun690.github.io/SABILI/)) | Complete the Quran together: khatma planner, groups of 2 to 30 people with live progress, and a multilingual reader | JavaScript, Firebase |
+| [SABILI](https://github.com/maamoun690/SABILI) ([live](https://maamoun690.github.io/SABILI/)) | Group reading app: shared reading plans, groups of 2 to 30 people with live progress, and a multilingual reader | JavaScript, Firebase |
 | [Daftari](https://github.com/maamoun690/daftari) | Course documents for students in organized folders, with every submission reviewed before it is published | React, TypeScript, Supabase |
 | [location-voiture](https://github.com/maamoun690/location-voiture) ([live](https://location-voiture.ethiodeploy.app/)) | Car rental application with online reservations and an admin dashboard | Laravel, PHP, MySQL |
 | [Delivery app](https://github.com/maamoun690/delivery-app) ([live](https://maamoun690.github.io/delivery-app/)) | Mobile delivery app with a store map and checkout, plus an admin panel for stores, products, orders and couriers | Flutter, Laravel, MySQL |
